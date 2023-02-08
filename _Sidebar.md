@@ -3,7 +3,7 @@
 <li>자바 스펙</li>
 <li>배포</li>
 <li>API 사용법</li>
-<li><a href="">이름</a></li>
+<li><a href="https://github.com/samkimpepper/giftbug/wiki/%EC%9D%B4%EB%A6%84">이름</a></li>
 </ul>
 
 <h1>개선</h1>
